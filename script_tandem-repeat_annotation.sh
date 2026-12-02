@@ -33,10 +33,6 @@ trf Tce_LRv5a_mtDNAv350.fasta 2 7 7 80 10 50 2000 -d -m -h #T. cristinae
 trf Tpa_LRv5a_mtDNAv350.fasta 2 7 7 80 10 50 2000 -d -m -h #T. podura
 trf Tbi_LRv4a_mtDNAv350.fasta 2 7 7 80 10 50 2000 -d -m -h #T. bartmani
 
-trf GCA_026315105.1_CAU_Lmig_1.0_genomic.fna 2 7 7 80 10 50 2000 -d -m -h #L. migratoria #TRF analysis had to be run separately for chr X, 8 and 10 because of time limitations on the cluster
-trf GCA_921293095.1_ioIscEleg1.1_genomic.fna 2 7 7 80 10 50 2000 -d -m -h #I. elegans
-trf Brsri_v3.fasta 2 7 7 80 10 50 2000 -d -m -h #B. rossius
-
 
 trf2gff -i Tps_LRv5b_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
 trf2gff -i Tdi_LRv5a_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
@@ -44,10 +40,6 @@ trf2gff -i Tcm_LRv5a_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .g
 trf2gff -i Tce_LRv5a_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
 trf2gff -i Tpa_LRv5a_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
 trf2gff -i Tbi_LRv5a_mtDNAv350.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
-
-trf2gff -i GCA_026315105.1_CAU_Lmig_1.0_genomic.fna.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
-trf2gff -i GCA_921293095.1_ioIscEleg1.1_genomic.fna.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
-trf2gff -i Brsri_v3.fasta.2.7.7.80.10.50.2000.dat #convert .dat to .gff3 file for parsing (installed from https://github.com/Adamtaranto/TRF2GFF)
 
 
 
